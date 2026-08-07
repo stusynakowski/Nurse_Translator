@@ -1,0 +1,17 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Hugging Face / model cache (if ever placed locally)
+.cache/
+
+# OS
+.DS_Store
+
+# Audio scratch files
+*.wav
+*.aiff
+*.m4a

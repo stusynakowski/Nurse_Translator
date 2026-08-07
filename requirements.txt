@@ -1,0 +1,6 @@
+# Local, Apple-Silicon-optimized stack (no external services required)
+mlx-whisper>=0.4.0     # Whisper speech-to-text, MLX (Apple Silicon) backend
+mlx-lm>=0.20.0         # Small local LLM inference, MLX backend
+gradio>=5.0.0          # Web UI with built-in microphone recording widget
+soundfile>=0.12.1      # Audio file I/O
+numpy>=1.26.0
